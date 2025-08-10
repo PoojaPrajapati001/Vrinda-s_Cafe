@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
+        }
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            position: relative;
+            align-items: center;
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            position: relative;
+            width: 400px;
+        }
+        .menu-item img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .menu-text h2 {
+            font-size: 22px;
+            margin: 0;
+        }
+        .menu-text p {
+            margin: 5px 0;
+            font-size: 16px;
+            color: #ccc;
+        }
+        .calories {
+            background: #ffcc00;
+            padding: 5px 10px;
+            border-radius: 5px;
+            color: black;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <div class="menu-item">
+            <img src="spaghetti-meat.jpg" alt="Spaghetti Meat Frying">
+            <div class="menu-text">
+                <h2>Spaghetti</h2>
+                <p>Meat Frying</p>
+                <span class="calories">560 Cal</span>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="spaghetti-olive.jpg" alt="Spaghetti with Olive Oil">
+            <div class="menu-text">
+                <h2>Spaghetti</h2>
+                <p>with Olive Oil</p>
+                <span class="calories">420 Cal</span>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="taco.jpg" alt="Taco Soup Recipe">
+            <div class="menu-text">
+                <h2>Taco</h2>
+                <p>Soup Recipe</p>
+                <span class="calories">480 Cal</span>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="spaghetti-oil.jpg" alt="Spaghetti with Olive Oil">
+            <div class="menu-text">
+                <h2>Spaghetti</h2>
+                <p>with Olive Oil</p>
+                <span class="calories">370 Cal</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Vrinda's Cafe</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    color: #d79c53;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #ffa726;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.btn:hover {
+    background-color: #ff8c00;
+}
+
+/* ✅ About Section */
+.about {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f8f1e4;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #6d4c41;
+}
+
+.about-text p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.about-image {
+    flex: 1;
+    text-align: right;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.about-image img:hover {
+    transform: scale(1.05);
+}
+
+/* ✅ Footer Styling */
+footer {
+    background-color: #f7941d;
+    padding: 80%;
+    color: #000;
+  }
+  
+  footer div {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 1500px;
+    margin: auto;
+  }
+  
+  footer div > div {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  footer h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  footer p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  footer ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  footer ul li {
+    margin-bottom: 5px;
+    font-size: 0.95em;
+  }
+  
+  footer a {
+    color: inherit;
+    text-decoration: none;
+  }
+  
+  footer a img {
+    width: 24px;
+    margin-right: 10px;
+    vertical-align: middle;
+  }
+  
+  footer a:hover {
+    opacity: 0.8;
+  }
+
+  
+  /* Footer Styles */
+.footer {
+  background-color: #f79521; /* Orange background */
+  color: #000; /* Black text */
+  padding: 50px 35px; 
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* Makes it responsive */
+  max-width: 1200px; /* Central container width */
+  margin: 0 auto; /* Center align */
+}
+
+.footer-section {
+  flex: 1; /* Equal space for all sections */
+  min-width: 200px; /* Minimum width for responsiveness */
+  margin: 10px; /* Space between sections */
+}
+
+.footer-section h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.footer-section p {
+  line-height: 1.6;
+  font-size: 20px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.footer-section a {
+  color: #000;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px; /* Spacing between icons */
+}
+
+.social-icons a {
+  font-size: 22px;
+  color: #000;
+}
+
+.social-icons a:hover {
+  color: #444; /* Slightly darker color on hover */
+}
+
+  
+
+    </style>
+</head>
+<body>
+<!-- ✅ Navbar (Same as Home Page) -->
+<header>
+    <h1>Vrinda's Cafe</h1>
+    <nav>
+        <ul>
+            <li><a href="index1.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <a href="form.html" class="btn">Sign up</a>
+</header>
+    <!-- ✅ About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Vrinda's Cafe</h2>
+                    <p>Welcome to Vrinda's Cafe, where every cup tells a story! ☕✨ We bring you the finest coffee, delicious treats, and a cozy atmosphere to make your moments special. Our team is dedicated to serving the best flavors with love and warmth. ❤️</p>
+                    <p>Come, sip, and relax with us!</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://b.zmtcdn.com/data/pictures/4/20880124/12ce27c72b38fac00095043d161f9231.jpg" alt="Vrinda's Cafe">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Footer (Same as Home Page) -->
+    <footer class="footer">
+        <div class="footer-container">
+          <!-- Cafe Description -->
+          <div class="footer-section">
+            <h3>Vrinda's Cafe</h3>
+            <p>It is the best cafe of Ashoka garden at very affordable price</p>
+          </div>
+      
+          <!-- Working Hours -->
+          <div class="footer-section">
+            <h3>Working Hours</h3>
+            <ul>
+              <li>Sunday - Thursday: 08:00am - 09:00pm</li>
+              <li>Only Friday: 03:00am - 09:00pm</li>
+              <li>Saturday: Closed</li>
+            </ul>
+          </div>
+      
+          <!-- Contact Information -->
+          <div class="footer-section">
+            <h3>Contact Us</h3>
+            <ul>
+                <li>Location: New ashoka garden, bhopal near chandra sweets</li> <br>
+                <li>Email Address: <a href="Vrinda'scafe345@gmail.com">Vrinda'scafe345@gmail.com</a></li><br>
+                <li>Phone Number: <a href="tel:+8801725648755">09806772126</a></li>
+            </ul>
+          </div>
+      
+          <!-- Social Media Links -->
+          <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+              <a href="#" target="_blank"><i class="ri-instagram-fill"></i> Instagram</a>
+              <a href="#" target="_blank"><i class="ri-facebook-circle-fill"></i> Facebook</a>
+              <a href="#" target="_blank"><i class="ri-twitter-fill"></i> Twitter</a>
+              <a href="#" target="_blank"><i class="ri-linkedin-fill"></i> Linkedin</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+</body>
+</html>
